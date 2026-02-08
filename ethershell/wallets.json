@@ -33,5 +33,32 @@
     "privateKey": "0x59c6995e998f97a5a0044966f0945389dc9e86dae88c7a8412f4603b6b78690d",
     "type": "user-imported",
     "contracts": []
+  },
+  {
+    "index": 2,
+    "address": "0x2e9d74F95BBCc7b7b208EDC4aBf871696b8Db954",
+    "privateKey": "554f0a4cf2e9def3c6307d26232fc1f402499348c6dc91184d449901744a2ed3",
+    "type": "user-imported",
+    "contracts": [
+      {
+        "address": "0xa01959ed72145FDCAf05432376D6B2daFe9b2850",
+        "deployedOn": "unknown",
+        "chainId": "505"
+      },
+      {
+        "address": "0xa01959ed72145FDCAf05432376D6B2daFe9b2850",
+        "deployedOn": "unknown",
+        "chainId": "505"
+      }
+    ],
+    "nonce": 37,
+    "balance": "99997367211300000000"
+  },
+  {
+    "index": 3,
+    "address": "0x51069B857a4e7c54d1dAF90e409a38A5E6ae6d25",
+    "privateKey": "504143bb02d4f4030d9b31ca9410750daaca24cecdf851da3e0e642a24afc1a3",
+    "type": "user-imported",
+    "contracts": []
   }
 ]
