@@ -14,7 +14,7 @@ const myDotFactory = new ethers.ContractFactory(myDotPostObj.abi, myDotPostObj.b
 console.info(`=== Deploying ... ===`);
 const deployTx = await myDotFactory.deploy(
     'MyDotPost',
-    'DOT',
+    'DFT',
     wallet.address
 );
 await deployTx.waitForDeployment();
