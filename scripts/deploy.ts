@@ -1,13 +1,15 @@
 /*================================= IMPORTS ============================*/
 import { ethers } from 'ethers';
 import fs from 'fs';
+import dotenv from 'dotenv';
+dotenv.config();
 
 /*================================ PRIMITIVES ==========================*/
 const provider = new ethers.JsonRpcProvider('https://rpc.dotone.network');
-const wallet = new ethers.Wallet('554f0a4cf2e9def3c6307d26232fc1f402499348c6dc91184d449901744a2ed3', provider);
+const wallet = new ethers.Wallet(process.env.PRIVATE_KEY!, provider);
 
 /*============================= FILES ================================*/
-const myDotPostObj = JSON.parse(fs.readFileSync('D://zwitter-nft-smart-contracts/artifacts/contracts/MyDotPost.sol/MyDotPost.json', 'utf8'));
+const myDotPostObj = JSON.parse(fs.readFileSync('artifacts/contracts/MyDotPost.sol/MyDotPost.json', 'utf8'));
 
 /*============================ DEPLOY ================================*/
 const myDotFactory = new ethers.ContractFactory(myDotPostObj.abi, myDotPostObj.bytecode, wallet);
